@@ -1,50 +1,190 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Harsh Sinha
-===================================================================================================================================
+<div align="center">
 
-Undergrad at IIT Patna | Tech, Finance & AI Enthusiast | Seeking Synergies in the Intersection |
-------------------------------------------------------------------------------------------------
+# Hi, I'm Harsh Sinha 👋
 
-I am proficient in Python, data structures, algorithms, machine learning, and visualisation. Passionate about solving real-world problems through projects. Actively engaged in workshops and competitions, gaining exposure to entrepreneurship, financial literacy, and open-source development. Eager to connect and learn from like-minded professionals and enthusiasts.
+### AI Engineer · Backend Systems · AI Agents · Quant
 
-* 🌍  I'm based in India
-* 💼 I'm currently working as the Founder's Office at [Multibagg AI](https://www.multibagg.ai)
-* 🖥️  See my portfolio at [Everything about me](http://bento.me/harshsinha)
-* ✉️  You can contact me at [sinha.harshsep@gmail.com](mailto:sinha.harshsep@gmail.com)
-* 🧠  I'm learning DSA, Data Science and Web Development.
-* 🤝  I'm open to collaborating on Finance and Data Science projects.
-* ⚡  I'm always up for a talk on tech, finance or startups.
+**IIT Patna '27 · Prev Founder's Office & AI Engineer @ Multibagg AI · National Finalist IFF FinTech Olympiad '24**
 
-<a href="https://www.github.com/harshsinha-12" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/harshsinha-12?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a><a href="https://www.x.com/sinhaharsh12" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/sinhaharsh12?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://harsh-portfolio-two-sigma.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-EC1C24?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/harshsinha12/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/sinhaharsh12)
 
-### Skills
+</div>
 
+---
 
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang-colored.svg" width="36" height="36" alt="rlang" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a><a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" width="36" height="36" alt="Ethereum" /></a><a href="https://solana.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/solana-colored.svg" width="36" height="36" alt="Solana" /></a>
-</p>
+## 👨‍💻 About Me
 
-[![An image of @harshsinha12's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/harshsinha12)](https://holopin.io/@harshsinha12)
+I'm a Computer Science & Data Analytics undergrad at **IIT Patna**, interested in building production-grade systems at the intersection of **AI, backend engineering and financial markets**.
 
-### Socials
+Previously, I worked in the **Founder's Office at Multibagg AI**, where I helped build and scale AI-powered stock research systems used by real investors.
 
-<p align="left"> <a href="https://discord.com/users/harshsinha_12" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/harshsinha-12" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://harshsinha.12.hashnode.dev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/harshsinha.12" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/harshsinha12" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="http://www.medium.com/sinha.harsh12sep" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/harsh_sinha1209" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@harshsinha.12" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+* 🤖 Built agentic workflows for **Ask Iris**, a multi-agent stock research assistant that has handled **500K+ user queries**
+* 📚 Worked on retrieval and RAG systems spanning **100K+ documents and 20M+ records**
+* 🧪 Built evaluation infrastructure with **LLM-as-a-Judge, tool-call validation, citation checks, latency tracking and failure analysis**
+* 📈 Engineered financial data, IPO, ETF and market intelligence pipelines
+* ⚙️ Worked across **TypeScript, Node.js, Python, PostgreSQL, Redis, BullMQ, Qdrant, Pinecone and Docker**
+* 🧠 Currently exploring **AI agents, memory systems, agent harnesses, quant systems and backend infrastructure**
+* 💼 Looking for **AI Engineering, LLM Engineering, FDE and Backend/SWE opportunities**
 
-### Badges
+📍 India
+📩 [sinha.harshsep@gmail.com](mailto:sinha.harshsep@gmail.com)
+🌐 [Portfolio](https://harsh-portfolio-two-sigma.vercel.app/)
+📄 [Resume](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing)
 
-<b>My GitHub Stats</b>
+---
 
-<a href="http://www.github.com/harshsinha-12"><img src="https://github-readme-stats.vercel.app/api?username=harshsinha-12&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="harshsinha-12's GitHub stats" /></a>
+## 🚀 Selected Work
 
-<a href="http://www.github.com/harshsinha-12"><img src="https://github-readme-streak-stats.herokuapp.com/?user=harshsinha-12&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+### 🐇 [Go Rabbit](https://github.com/harshsinha-12/go-rabbit)
 
-<a href="https://github.com/harshsinha-12" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshsinha-12&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+Agentic AI contributor that scans approved Go repositories, identifies issues, generates patches, validates changes and prepares PR drafts through a guarded multi-stage workflow.
 
-<b>Top Repositories</b>
+`TypeScript` `Next.js` `OpenAI` `GitHub API` `Zod`
 
-<div width="100%" align="center"><a href="https://github.com/harshsinha-12/ProfitOlio" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshsinha-12&repo=ProfitOlio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/harshsinha-12/Algerian_Fire_EndtoEndPrediction" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshsinha-12&repo=Algerian_Fire_EndtoEndPrediction&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+---
 
+### 📊 [LLM Trading Arena](https://github.com/harshsinha-12/the-llm-trading-arena-backend)
 
-<div width="100%" align="center"><a href="https://github.com/harshsinha-12/Stock-Predictor" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshsinha-12&repo=Stock-Predictor&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/harshsinha-12/Nifty50-EMA" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshsinha-12&repo=Nifty50-EMA&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
+Research-grade paper trading arena where multiple LLMs compete on Nifty 50 stocks using deterministic market snapshots, quant features, execution rules and portfolio-level risk constraints.
+
+`TypeScript` `Node.js` `Redis` `BullMQ` `LLMs` `Quant`
+
+---
+
+### 📱 [Instagram Creative Intelligence Analyzer](https://github.com/harshsinha-12/instagram-analysis)
+
+AI-powered system for analyzing public Instagram accounts, ranking high-signal content and extracting creative intelligence from captions, metrics, transcripts and video frames.
+
+`TypeScript` `Next.js` `OpenAI` `FFmpeg` `SSE` `Zod`
+
+---
+
+### 🧠 [OpenClaude Memory](https://github.com/harshsinha-12/openclaude-memory)
+
+Experimenting with persistent memory infrastructure for coding and AI agents, with a focus on giving agents reusable context across sessions and tasks.
+
+`AI Agents` `Memory` `Agent Infrastructure`
+
+---
+
+### 💸 [MTF Calculator](https://github.com/harshsinha-12/mtf-calculator)
+
+A finance-focused tool for understanding margin trading facility economics, leverage, costs and position outcomes.
+
+`Finance` `Trading` `Web`
+
+---
+
+## 🏗️ Previously @ Multibagg AI
+
+**Founder's Office · January 2025 - June 2026**
+
+Worked directly with the founder across AI engineering, backend infrastructure, retrieval systems, financial data and product workflows.
+
+Some of the systems I worked on included:
+
+* **Ask Iris** - Multi-agent stock research assistant serving 500K+ user queries
+* Tool-calling across **SQL, RAG, web search and financial data**
+* Retrieval over **100K+ documents and 20M+ records**
+* **Qdrant/Pinecone** infrastructure with hybrid search, reranking, filters, chunking and citations
+* LLM evaluation and agent harness infrastructure
+* IPO and ETF document intelligence pipelines
+* AI-powered stock screening
+* Production financial analytics covering **300+ ratios and indicators**
+* Redis-based infrastructure, queues and automation systems
+* Real-time AI systems for market news and exchange announcements
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square\&logo=go\&logoColor=white)
+
+### AI / LLM
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square\&logo=openai\&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Vector_Retrieval-8A2BE2?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-Tool_Calling-orange?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
+
+### Backend & Infrastructure
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square\&logo=redis\&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square\&logo=prisma\&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-Queues-red?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+
+---
+
+## 🏆 Highlights
+
+* 🥇 **National Finalist - India FinTech Forum FinTech Olympiad 2024**
+* 🤖 Helped build AI systems serving **500K+ user queries**
+* 📚 Worked with retrieval infrastructure spanning **100K+ documents**
+* 🗃️ Built systems operating across **20M+ financial records**
+* 📊 Maintained financial analytics infrastructure covering **300+ ratios and technical indicators**
+* 🚀 Built projects across **AI agents, quant, financial infrastructure and developer tooling**
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/harshsinha-12">
+  <img src="https://github-readme-stats.vercel.app/api?username=harshsinha-12&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Harsh's GitHub Stats" />
+</a>
+
+<br/>
+<br/>
+
+<a href="https://github.com/harshsinha-12">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshsinha-12&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
+</a>
+
+<br/>
+<br/>
+
+<a href="https://github.com/harshsinha-12">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshsinha-12&theme=github_dark" alt="Top Languages" />
+</a>
+
+</div>
+
+---
+
+## 🏅 Badges
+
+[![Holopin Badges](https://holopin.me/harshsinha12)](https://holopin.io/@harshsinha12)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always up for conversations around **AI agents, LLM systems, backend engineering, quant, financial markets and startups**.
+
+<div align="center">
+
+[Portfolio](https://harsh-portfolio-two-sigma.vercel.app/) ·
+[Resume](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing) ·
+[LinkedIn](https://www.linkedin.com/in/harshsinha12/) ·
+[GitHub](https://github.com/harshsinha-12) ·
+[X](https://x.com/sinhaharsh12) ·
+[Email](mailto:sinha.harshsep@gmail.com)
+
+</div>
