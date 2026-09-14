@@ -6,7 +6,7 @@
 
 **IIT Patna '27 · Prev Founder's Office & AI Engineer @ Multibagg AI · National Finalist IFF FinTech Olympiad '24**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://harsh-portfolio-two-sigma.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://www.harshsinha.dev/)
 [![Resume](https://img.shields.io/badge/Resume-View_PDF-EC1C24?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/harshsinha12/)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/sinhaharsh12)
@@ -180,7 +180,7 @@ I'm always up for conversations around **AI agents, LLM systems, backend enginee
 
 <div align="center">
 
-[Portfolio](https://harsh-portfolio-two-sigma.vercel.app/) ·
+[Portfolio](https://www.harshsinha.dev/) ·
 [Resume](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing) ·
 [LinkedIn](https://www.linkedin.com/in/harshsinha12/) ·
 [GitHub](https://github.com/harshsinha-12) ·
