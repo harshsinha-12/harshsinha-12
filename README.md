@@ -2,189 +2,119 @@
 
 # Hi, I'm Harsh Sinha 👋
 
-### AI Engineer · Backend Systems · AI Agents · Quant
+**AI Engineering · Agentic Systems · Backend Infrastructure**
 
-**IIT Patna '27 · Prev Founder's Office & AI Engineer @ Multibagg AI · National Finalist IFF FinTech Olympiad '24**
+Final-year BS student at IIT Patna '27 · Previously at Scalio and Multibagg AI
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://www.harshsinha.dev/)
-[![Resume](https://img.shields.io/badge/Resume-View_PDF-EC1C24?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/harshsinha12/)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/sinhaharsh12)
+**2× National Finalist** · Build for Bharat (Scaler × Wispr Flow) & IFF FinTech Olympiad '24
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://www.harshsinha.dev/)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshsinha12/)
+[![X](https://img.shields.io/badge/X-Follow-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sinhaharsh12)
 
----
+**Open to AI Engineering, Forward-Deployed Engineering & Founding Engineer roles from January 2027.**
 
-## 👨‍💻 About Me
-
-I'm a Computer Science & Data Analytics undergrad at **IIT Patna**, interested in building production-grade systems at the intersection of **AI, backend engineering and financial markets**.
-
-Previously, I worked in the **Founder's Office at Multibagg AI**, where I helped build and scale AI-powered stock research systems used by real investors.
-
-* 🤖 Built agentic workflows for **Ask Iris**, a multi-agent stock research assistant that has handled **500K+ user queries**
-* 📚 Worked on retrieval and RAG systems spanning **100K+ documents and 20M+ records**
-* 🧪 Built evaluation infrastructure with **LLM-as-a-Judge, tool-call validation, citation checks, latency tracking and failure analysis**
-* 📈 Engineered financial data, IPO, ETF and market intelligence pipelines
-* ⚙️ Worked across **TypeScript, Node.js, Python, PostgreSQL, Redis, BullMQ, Qdrant, Pinecone and Docker**
-* 🧠 Currently exploring **AI agents, memory systems, agent harnesses, quant systems and backend infrastructure**
-* 💼 Looking for **AI Engineering, LLM Engineering, FDE and Backend/SWE opportunities**
-
-📍 India
-📩 [sinha.harshsep@gmail.com](mailto:sinha.harshsep@gmail.com)
-🌐 [Portfolio](https://harsh-portfolio-two-sigma.vercel.app/)
-📄 [Resume](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing)
-
----
-
-## 🚀 Selected Work
-
-### 🐇 [Go Rabbit](https://github.com/harshsinha-12/go-rabbit)
-
-Agentic AI contributor that scans approved Go repositories, identifies issues, generates patches, validates changes and prepares PR drafts through a guarded multi-stage workflow.
-
-`TypeScript` `Next.js` `OpenAI` `GitHub API` `Zod`
-
----
-
-### 📊 [LLM Trading Arena](https://github.com/harshsinha-12/the-llm-trading-arena-backend)
-
-Research-grade paper trading arena where multiple LLMs compete on Nifty 50 stocks using deterministic market snapshots, quant features, execution rules and portfolio-level risk constraints.
-
-`TypeScript` `Node.js` `Redis` `BullMQ` `LLMs` `Quant`
-
----
-
-### 📱 [Instagram Creative Intelligence Analyzer](https://github.com/harshsinha-12/instagram-analysis)
-
-AI-powered system for analyzing public Instagram accounts, ranking high-signal content and extracting creative intelligence from captions, metrics, transcripts and video frames.
-
-`TypeScript` `Next.js` `OpenAI` `FFmpeg` `SSE` `Zod`
-
----
-
-### 🧠 [OpenClaude Memory](https://github.com/harshsinha-12/openclaude-memory)
-
-Experimenting with persistent memory infrastructure for coding and AI agents, with a focus on giving agents reusable context across sessions and tasks.
-
-`AI Agents` `Memory` `Agent Infrastructure`
-
----
-
-### 💸 [MTF Calculator](https://github.com/harshsinha-12/mtf-calculator)
-
-A finance-focused tool for understanding margin trading facility economics, leverage, costs and position outcomes.
-
-`Finance` `Trading` `Web`
-
----
-
-## 🏗️ Previously @ Multibagg AI
-
-**Founder's Office · January 2025 - June 2026**
-
-Worked directly with the founder across AI engineering, backend infrastructure, retrieval systems, financial data and product workflows.
-
-Some of the systems I worked on included:
-
-* **Ask Iris** - Multi-agent stock research assistant serving 500K+ user queries
-* Tool-calling across **SQL, RAG, web search and financial data**
-* Retrieval over **100K+ documents and 20M+ records**
-* **Qdrant/Pinecone** infrastructure with hybrid search, reranking, filters, chunking and citations
-* LLM evaluation and agent harness infrastructure
-* IPO and ETF document intelligence pipelines
-* AI-powered stock screening
-* Production financial analytics covering **300+ ratios and indicators**
-* Redis-based infrastructure, queues and automation systems
-* Real-time AI systems for market news and exchange announcements
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square\&logo=go\&logoColor=white)
-
-### AI / LLM
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square\&logo=openai\&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-Vector_Retrieval-8A2BE2?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-Tool_Calling-orange?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-
-### Backend & Infrastructure
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square\&logo=redis\&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square\&logo=prisma\&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-Queues-red?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-
----
-
-## 🏆 Highlights
-
-* 🥇 **National Finalist - India FinTech Forum FinTech Olympiad 2024**
-* 🤖 Helped build AI systems serving **500K+ user queries**
-* 📚 Worked with retrieval infrastructure spanning **100K+ documents**
-* 🗃️ Built systems operating across **20M+ financial records**
-* 📊 Maintained financial analytics infrastructure covering **300+ ratios and technical indicators**
-* 🚀 Built projects across **AI agents, quant, financial infrastructure and developer tooling**
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/harshsinha-12">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshsinha-12&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Harsh's GitHub Stats" />
-</a>
-
-<br/>
-<br/>
-
-<a href="https://github.com/harshsinha-12">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshsinha-12&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
-</a>
-
-<br/>
-<br/>
-
-<a href="https://github.com/harshsinha-12">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshsinha-12&theme=github_dark" alt="Top Languages" />
-</a>
+*Shipping fast, learning faster.*
 
 </div>
 
----
+## About me
 
-## 🏅 Badges
+I build AI systems that go beyond chat: agents that retrieve evidence, call tools, execute workflows, and recover when things go wrong. My interests span agent harnesses, memory, evaluations, voice AI, multimodal systems, and quantitative finance.
+
+My favorite problems sit at the intersection of research, engineering, and actually shipping products.
+
+## Selected projects
+
+| Project | What it does |
+| :--- | :--- |
+| **[Scout](https://github.com/harshsinha-12/scout)** · [Live](https://scout-cloud.vercel.app) | Voice-first marketing teammate for local businesses. Researches the market, recommends an evidence-backed strategy, and creates multilingual reels. **National finalist, Build for Bharat.** |
+| **[Kaam Ki Baat](https://github.com/harshsinha-12/kaam-ki-baat)** · [Live](https://kaam-ki-baat-xi.vercel.app) | Voice teammate for engineering teams that connects meeting decisions to code, cites its sources, and verifies writes through read-back. Built at Wispr × Bolna. |
+| **[Tourist](https://github.com/harshsinha-12/tourist)** · [Demo](https://web-sigma-orpin-64.vercel.app) | Experimental cloud coding agent with an interactive codebase city. The prototype is runnable; persistent memory and reinforcement-learning loops are in development. |
+| **[Go Rabbit](https://github.com/harshsinha-12/go-rabbit)** · [Live](https://go-rabbit-sable.vercel.app) | Agentic contributor assistant that turns Go issues into validated patches and draft PRs through explicit safety gates. |
+| **[LLM Trading Arena](https://github.com/harshsinha-12/the-llm-trading-arena-backend)** · [Dashboard](https://the-llm-trading-arena-frontend.vercel.app) | Nifty 50 paper-trading engine for competing LLMs, with quantitative features, portfolio risk constraints and deterministic Redis-backed replay. [Frontend](https://github.com/harshsinha-12/-the-llm-trading-arena-frontend). |
+| **[Room FloorPlan](https://github.com/harshsinha-12/roomplan) & [Library Survey](https://github.com/harshsinha-12/library-estimate)** | Multimodal spatial intelligence using iPhone LiDAR, computer vision and LLMs to produce auditable floor plans, inventory and valuation evidence. |
+| **[DevSweep](https://github.com/harshsinha-12/dev-sweep)** | Native SwiftUI macOS utility that identifies regeneratable developer files and safely moves approved items to Trash. |
+| **[Instagram Creative Intelligence](https://github.com/harshsinha-12/instagram-analysis)** · [Live](https://instagram-analysis-red.vercel.app) | Evidence-first content analysis pipeline using deterministic post ranking, transcripts and video frames to inform creative strategy. |
+
+**Currently building:** [Vouch](https://www.usevouch.io/) - an early-preview, proof-based job referral product.
+
+[Explore all projects and demos on my portfolio](https://www.harshsinha.dev/).
+
+## Experience
+
+### [Scalio](https://scalio.app/) · Developer
+*October 2026 - December 2026 · Bengaluru*
+
+- Shipped AI marketing workflows across backend, web and mobile at a platform serving **1.1M users, including 35K paying users**.
+- Rebuilt AI content scheduling into rolling generation workflows supporting up to 35-day strategies, with resumable jobs and priority scheduling.
+- Hardened image and video generation through provider fallbacks, bounded retries and charge-safe recovery; improved cross-platform social OAuth and billing reliability.
+
+`TypeScript` `Next.js` `Expo` `Node.js` `PostgreSQL` `Drizzle` `Inngest`
+
+### [Multibagg AI](https://www.multibagg.ai/) · Founder's Office & AI Engineer
+*January 2025 - June 2026*
+
+- Helped build [Ask Iris](https://www.multibagg.ai/ask-iris), a multi-agent investment research assistant that has answered **500K+ user queries**, with SQL, RAG, web search, citations and streaming.
+- Built retrieval and document-intelligence workflows across **100K+ documents and 20M+ records**; optimized vector infrastructure costs by up to **80%**.
+- Developed agent evaluation harnesses, LLM-as-a-judge scoring, citation and tool-call validation, and financial automation spanning 300+ ratios and indicators.
+
+`TypeScript` `Python` `OpenAI` `Prisma` `PostgreSQL` `Qdrant` `Pinecone` `Redis` `BullMQ` `Azure`
+
+## Open source
+
+Contributing to [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), with work on [agent switching and resume reliability](https://github.com/OrchestratorInc/agent-orchestrator/pull/9387), [worktree recovery](https://github.com/OrchestratorInc/agent-orchestrator/pull/9807), and [model usage limits](https://github.com/OrchestratorInc/agent-orchestrator/pull/9508).
+
+## Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| Languages | TypeScript, Python, JavaScript, Swift, SQL |
+| AI & agents | OpenAI, Gemini, Mastra, LangChain, LangGraph, RAG, tool calling, LLM evaluations |
+| Backend & frontend | Node.js, Fastify, Next.js, React, Expo, FastAPI |
+| Data & infrastructure | PostgreSQL, Prisma, Drizzle, Redis, BullMQ, Inngest, Pinecone, Qdrant, Docker, Azure, Supabase |
+| Multimodal & testing | FFmpeg, computer vision, LiDAR, Vitest, Zod |
+
+## Achievements
+
+- **National Finalist:** Scaler × Wispr Flow, Build for Bharat 2026 (Scout; 100K+ entries nationally).
+- **National Finalist:** [India FinTech Forum FinTech Olympiad 2024](https://www.linkedin.com/posts/harshsinha12_fintecholympiad2024-fintech-nationalfinalist-activity-7259242419387314176-kO12) (top 30 among 100K+ candidates).
+- **2nd Place:** Mine The Model, Celesta IIT Patna (stock-price ML competition).
+- **Certificate of Merit:** Summer of Quant 2024, IIT Kharagpur.
+
+## Writing
+
+I write about what goes into making AI agents reliable, useful, and measurable.
+
+- [Building AI Agents That Know When to Stop](https://www.harshsinha.dev/articles/building-ai-agents-that-know-when-to-stop)
+- [Memory as the Missing Layer in Self-Improving AI Agents](https://www.harshsinha.dev/articles/self-improving-agents-memory-missing-layer)
+- [How I'm Building Tourist: A Cloud Coding Agent That Lives in a City](https://www.harshsinha.dev/articles/building-tourist-a-cloud-coding-agent-in-a-city)
+
+<details>
+<summary>GitHub activity and badges</summary>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/harshsinha-12">
+    <img src="https://github-readme-stats.vercel.app/api?username=harshsinha-12&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/harshsinha-12">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshsinha-12&theme=github_dark" alt="Repositories per language" />
+  </a>
+</p>
 
 [![Holopin Badges](https://holopin.me/harshsinha12)](https://holopin.io/@harshsinha12)
 
+</details>
+
 ---
-
-## 🤝 Let's Connect
-
-I'm always up for conversations around **AI agents, LLM systems, backend engineering, quant, financial markets and startups**.
 
 <div align="center">
 
-[Portfolio](https://www.harshsinha.dev/) ·
-[Resume](https://drive.google.com/file/d/1Iq1ZV_sMimkoGrNui8gR6_VP04-el2TD/view?usp=sharing) ·
-[LinkedIn](https://www.linkedin.com/in/harshsinha12/) ·
-[GitHub](https://github.com/harshsinha-12) ·
-[X](https://x.com/sinhaharsh12) ·
-[Email](mailto:sinha.harshsep@gmail.com)
+**Let's build something.**
+
+[Email](mailto:sinha.harshsep@gmail.com) · [Portfolio](https://www.harshsinha.dev/) · [LinkedIn](https://www.linkedin.com/in/harshsinha12/) · [X](https://x.com/sinhaharsh12)
 
 </div>
